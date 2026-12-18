@@ -1,0 +1,19 @@
+# never commit the vendor binaries or any patched/backup copies
+*.vst3
+patched/
+backup_orig/
+sc_patched/
+sc_backup_orig/
+
+# python
+__pycache__/
+*.pyc
+
+# IDA / RE scratch
+*.i64
+*.idb
+*.id0
+*.id1
+*.id2
+*.nam
+*.til
